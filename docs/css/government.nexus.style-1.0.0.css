@@ -212,6 +212,9 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(31px,4.3vw,54px);lin
 /* ── Appendix + footer ── */
 .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
 .chip{display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:13px;font-weight:600;color:var(--ink)}
+a.chip{text-decoration:none;transition:border-color .2s,transform .2s}
+a.chip span{font-family:var(--tech);font-size:.7em;color:var(--ci,var(--i2))}
+a.chip:hover{border-color:var(--c);transform:translateY(-1px)}
 .chip::before{content:'';width:10px;aspect-ratio:.866;-webkit-clip-path:var(--hex);clip-path:var(--hex);background:var(--c)}
 .appendix{padding:clamp(48px,6vw,72px) var(--gut);text-align:center;border-top:1px solid var(--line)}
 .appendix .chips{max-width:860px;margin:18px auto 0}
