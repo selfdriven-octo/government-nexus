@@ -6,34 +6,34 @@ Use the JSON endpoints below rather than scraping the HTML. Cite each source's c
 
 ## Machine interface
 
-- [API index](https://www.government.nexus/api/index.json): every edition and endpoint
-- [Agent card](https://www.government.nexus/.well-known/agent.json): capabilities, skills and usage policy
-- [All Australian sources](https://www.government.nexus/api/australia/sources.json)
-- [Australian sources with an API](https://www.government.nexus/api/australia/apis.json)
+- [API index](https://government.nexus/api/index.json): every edition and endpoint
+- [Agent card](https://government.nexus/.well-known/agent.json): capabilities, skills and usage policy
+- [All Australian sources](https://government.nexus/api/australia/sources.json)
+- [Australian sources with an API](https://government.nexus/api/australia/apis.json)
 
 ## By jurisdiction
 
-- [Commonwealth](https://www.government.nexus/api/australia/jurisdictions/cth.json)
-- [New South Wales](https://www.government.nexus/api/australia/jurisdictions/nsw.json)
-- [Victoria](https://www.government.nexus/api/australia/jurisdictions/vic.json)
-- [Queensland](https://www.government.nexus/api/australia/jurisdictions/qld.json)
-- [Western Australia](https://www.government.nexus/api/australia/jurisdictions/wa.json)
-- [South Australia](https://www.government.nexus/api/australia/jurisdictions/sa.json)
-- [Tasmania](https://www.government.nexus/api/australia/jurisdictions/tas.json)
-- [Australian Capital Territory](https://www.government.nexus/api/australia/jurisdictions/act.json)
-- [Northern Territory](https://www.government.nexus/api/australia/jurisdictions/nt.json)
-- [Local government](https://www.government.nexus/api/australia/jurisdictions/local.json)
+- [Commonwealth](https://government.nexus/api/australia/jurisdictions/cth.json)
+- [New South Wales](https://government.nexus/api/australia/jurisdictions/nsw.json)
+- [Victoria](https://government.nexus/api/australia/jurisdictions/vic.json)
+- [Queensland](https://government.nexus/api/australia/jurisdictions/qld.json)
+- [Western Australia](https://government.nexus/api/australia/jurisdictions/wa.json)
+- [South Australia](https://government.nexus/api/australia/jurisdictions/sa.json)
+- [Tasmania](https://government.nexus/api/australia/jurisdictions/tas.json)
+- [Australian Capital Territory](https://government.nexus/api/australia/jurisdictions/act.json)
+- [Northern Territory](https://government.nexus/api/australia/jurisdictions/nt.json)
+- [Local government](https://government.nexus/api/australia/jurisdictions/local.json)
 
 ## By domain
 
-- [Front Doors](https://www.government.nexus/api/australia/domains/front-doors.json): Every Australian government publishes through its own portal. Several run on CKAN, so one search pattern works across them, and data.gov.au harvests records from state and territory catalogues as well.
-- [People & Economy](https://www.government.nexus/api/australia/domains/economy.json): The Australian Bureau of Statistics serves most headline statistics through an SDMX API. Business and company registers arrive as bulk files you can load whole.
-- [Money & Accountability](https://www.government.nexus/api/australia/domains/money.json): Budgets, contracts, grants, charities and political finance each have a register of their own. Contract notices are published in the Open Contracting Data Standard.
-- [Law & Democracy](https://www.government.nexus/api/australia/domains/law.json): Legislation, Hansard and election results come as structured files. Federal results are released as CSV after each event, and parliaments in two states run public APIs.
-- [Land, Sea & Climate](https://www.government.nexus/api/australia/domains/place.json): Spatial data is the deepest layer of Australian open data. It covers addresses, boundaries, elevation, satellite imagery, weather, emissions and biodiversity.
-- [Services & Society](https://www.government.nexus/api/australia/domains/services.json): Hospitals, schools, transport, disability support and justice. Transport agencies publish timetables in GTFS, and most real-time feeds sit behind a free key.
+- [Front Doors](https://government.nexus/api/australia/domains/front-doors.json): Every Australian government publishes through its own portal. Several run on CKAN, so one search pattern works across them, and data.gov.au harvests records from state and territory catalogues as well.
+- [People & Economy](https://government.nexus/api/australia/domains/economy.json): The Australian Bureau of Statistics serves most headline statistics through an SDMX API. Business and company registers arrive as bulk files you can load whole.
+- [Money & Accountability](https://government.nexus/api/australia/domains/money.json): Budgets, contracts, grants, charities and political finance each have a register of their own. Contract notices are published in the Open Contracting Data Standard.
+- [Law & Democracy](https://government.nexus/api/australia/domains/law.json): Legislation, Hansard and election results come as structured files. Federal results are released as CSV after each event, and parliaments in two states run public APIs.
+- [Land, Sea & Climate](https://government.nexus/api/australia/domains/place.json): Spatial data is the deepest layer of Australian open data. It covers addresses, boundaries, elevation, satellite imagery, weather, emissions and biodiversity.
+- [Services & Society](https://government.nexus/api/australia/domains/services.json): Hospitals, schools, transport, disability support and justice. Transport agencies publish timetables in GTFS, and most real-time feeds sit behind a free key.
 
 ## For people
 
-- [Australia edition](https://www.government.nexus/australia/)
-- [Agent interface guide](https://www.government.nexus/agents/)
+- [Australia edition](https://government.nexus/australia/)
+- [Agent interface guide](https://government.nexus/agents/)

@@ -9,91 +9,91 @@
       "id": "australia",
       "name": "Australia",
       "count": 78,
-      "page": "https://www.government.nexus/australia/",
-      "sources": "https://www.government.nexus/api/australia/sources.json",
-      "apis": "https://www.government.nexus/api/australia/apis.json",
+      "page": "https://government.nexus/australia/",
+      "sources": "https://government.nexus/api/australia/sources.json",
+      "apis": "https://government.nexus/api/australia/apis.json",
       "jurisdictions": [
         {
           "id": "cth",
           "name": "Commonwealth",
-          "url": "https://www.government.nexus/api/australia/jurisdictions/cth.json"
+          "url": "https://government.nexus/api/australia/jurisdictions/cth.json"
         },
         {
           "id": "nsw",
           "name": "New South Wales",
-          "url": "https://www.government.nexus/api/australia/jurisdictions/nsw.json"
+          "url": "https://government.nexus/api/australia/jurisdictions/nsw.json"
         },
         {
           "id": "vic",
           "name": "Victoria",
-          "url": "https://www.government.nexus/api/australia/jurisdictions/vic.json"
+          "url": "https://government.nexus/api/australia/jurisdictions/vic.json"
         },
         {
           "id": "qld",
           "name": "Queensland",
-          "url": "https://www.government.nexus/api/australia/jurisdictions/qld.json"
+          "url": "https://government.nexus/api/australia/jurisdictions/qld.json"
         },
         {
           "id": "wa",
           "name": "Western Australia",
-          "url": "https://www.government.nexus/api/australia/jurisdictions/wa.json"
+          "url": "https://government.nexus/api/australia/jurisdictions/wa.json"
         },
         {
           "id": "sa",
           "name": "South Australia",
-          "url": "https://www.government.nexus/api/australia/jurisdictions/sa.json"
+          "url": "https://government.nexus/api/australia/jurisdictions/sa.json"
         },
         {
           "id": "tas",
           "name": "Tasmania",
-          "url": "https://www.government.nexus/api/australia/jurisdictions/tas.json"
+          "url": "https://government.nexus/api/australia/jurisdictions/tas.json"
         },
         {
           "id": "act",
           "name": "Australian Capital Territory",
-          "url": "https://www.government.nexus/api/australia/jurisdictions/act.json"
+          "url": "https://government.nexus/api/australia/jurisdictions/act.json"
         },
         {
           "id": "nt",
           "name": "Northern Territory",
-          "url": "https://www.government.nexus/api/australia/jurisdictions/nt.json"
+          "url": "https://government.nexus/api/australia/jurisdictions/nt.json"
         },
         {
           "id": "local",
           "name": "Local government",
-          "url": "https://www.government.nexus/api/australia/jurisdictions/local.json"
+          "url": "https://government.nexus/api/australia/jurisdictions/local.json"
         }
       ],
       "domains": [
         {
           "id": "front-doors",
           "name": "Front Doors",
-          "url": "https://www.government.nexus/api/australia/domains/front-doors.json"
+          "url": "https://government.nexus/api/australia/domains/front-doors.json"
         },
         {
           "id": "economy",
           "name": "People & Economy",
-          "url": "https://www.government.nexus/api/australia/domains/economy.json"
+          "url": "https://government.nexus/api/australia/domains/economy.json"
         },
         {
           "id": "money",
           "name": "Money & Accountability",
-          "url": "https://www.government.nexus/api/australia/domains/money.json"
+          "url": "https://government.nexus/api/australia/domains/money.json"
         },
         {
           "id": "law",
           "name": "Law & Democracy",
-          "url": "https://www.government.nexus/api/australia/domains/law.json"
+          "url": "https://government.nexus/api/australia/domains/law.json"
         },
         {
           "id": "place",
           "name": "Land, Sea & Climate",
-          "url": "https://www.government.nexus/api/australia/domains/place.json"
+          "url": "https://government.nexus/api/australia/domains/place.json"
         },
         {
           "id": "services",
           "name": "Services & Society",
-          "url": "https://www.government.nexus/api/australia/domains/services.json"
+          "url": "https://government.nexus/api/australia/domains/services.json"
         }
       ]
     }

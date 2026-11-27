@@ -3,8 +3,8 @@
   "edition": "Australia",
   "version": "1.0.0",
   "checked": "2026-11-28",
-  "home": "https://www.government.nexus/australia/",
-  "agents": "https://www.government.nexus/agents/",
+  "home": "https://government.nexus/australia/",
+  "agents": "https://government.nexus/agents/",
   "domains": [
     {
       "id": "front-doors",

@@ -30,7 +30,7 @@ permalink: /agents/
     <h2>Seven addresses</h2>
     <table class="ep"><thead><tr><th scope="col">GET</th><th scope="col">Returns</th></tr></thead><tbody><tr><td><a href="/api/index.json">/api/index.json</a></td><td>Start here. Lists editions and every endpoint below.</td></tr><tr><td><a href="/api/australia/sources.json">/api/australia/sources.json</a></td><td>All 78 Australian sources.</td></tr><tr><td><a href="/api/australia/apis.json">/api/australia/apis.json</a></td><td>23 sources that expose a machine API.</td></tr><tr><td><a href="/api/australia/jurisdictions/qld.json">/api/australia/jurisdictions/{code}.json</a></td><td>One government: cth, nsw, vic, qld, wa, sa, tas, act, nt, local. Councils also appear under their state.</td></tr><tr><td><a href="/api/australia/domains/money.json">/api/australia/domains/{id}.json</a></td><td>One domain: front-doors, economy, money, law, place, services.</td></tr><tr><td><a href="/.well-known/agent.json">/.well-known/agent.json</a></td><td>Agent card: capabilities, skills, usage policy. Also at /agents/agent.json.</td></tr><tr><td><a href="/llms.txt">/llms.txt</a></td><td>Plain-language map of the site for language models.</td></tr></tbody></table>
     <pre class="code"><code>// Which Queensland sources have an API that needs no key?
-const r = await fetch(&quot;https://www.government.nexus/api/australia/jurisdictions/qld.json&quot;);
+const r = await fetch(&quot;https://government.nexus/api/australia/jurisdictions/qld.json&quot;);
 const { sources } = await r.json();
 sources
   .filter(s =&gt; s.access.includes(&quot;API&quot;) &amp;&amp; !s.key_required)

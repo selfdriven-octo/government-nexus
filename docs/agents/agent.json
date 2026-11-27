@@ -2,14 +2,14 @@
   "schema_version": "1.0",
   "name": "government.nexus",
   "description": "A Nexus for Intelligent Governance. A read-only directory of official open government data sources, starting with Australia (78 sources across the Commonwealth, states, territories and councils).",
-  "url": "https://www.government.nexus/",
+  "url": "https://government.nexus/",
   "version": "1.0.0",
   "provider": {
     "name": "government.nexus",
-    "url": "https://www.government.nexus/",
+    "url": "https://government.nexus/",
     "companion_of": "https://dsociety.io/"
   },
-  "documentation_url": "https://www.government.nexus/agents/",
+  "documentation_url": "https://government.nexus/agents/",
   "identity": {
     "type": "KERI",
     "aid": "<being-autonomic-identifier>",
@@ -29,14 +29,14 @@
       "id": "api-index",
       "type": "http-json",
       "method": "GET",
-      "url": "https://www.government.nexus/api/index.json",
+      "url": "https://government.nexus/api/index.json",
       "description": "Entry point listing editions and every endpoint."
     },
     {
       "id": "llms-txt",
       "type": "text",
       "method": "GET",
-      "url": "https://www.government.nexus/llms.txt",
+      "url": "https://government.nexus/llms.txt",
       "description": "Plain-language guide for language models."
     }
   ],
@@ -45,7 +45,7 @@
       "id": "list-sources",
       "name": "List sources",
       "description": "Every source in an edition.",
-      "endpoint": "https://www.government.nexus/api/australia/sources.json",
+      "endpoint": "https://government.nexus/api/australia/sources.json",
       "examples": [
         "What open government data does Australia publish?"
       ]
@@ -54,7 +54,7 @@
       "id": "by-jurisdiction",
       "name": "Sources by jurisdiction",
       "description": "Sources for one government; local councils are also returned under their state.",
-      "endpoint": "https://www.government.nexus/api/australia/jurisdictions/{jurisdiction}.json",
+      "endpoint": "https://government.nexus/api/australia/jurisdictions/{jurisdiction}.json",
       "parameters": {
         "jurisdiction": [
           "cth",
@@ -77,7 +77,7 @@
       "id": "by-domain",
       "name": "Sources by domain",
       "description": "Sources for one of the six domains.",
-      "endpoint": "https://www.government.nexus/api/australia/domains/{domain}.json",
+      "endpoint": "https://government.nexus/api/australia/domains/{domain}.json",
       "parameters": {
         "domain": [
           "front-doors",
@@ -96,7 +96,7 @@
       "id": "apis-only",
       "name": "Machine APIs",
       "description": "Only sources that expose an API, with standards and key requirements.",
-      "endpoint": "https://www.government.nexus/api/australia/apis.json",
+      "endpoint": "https://government.nexus/api/australia/apis.json",
       "examples": [
         "Which Australian government data can I query by API without a key?"
       ]
