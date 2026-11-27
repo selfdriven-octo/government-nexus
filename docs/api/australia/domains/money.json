@@ -1,0 +1,161 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "money",
+    "title": "Money & Accountability"
+  },
+  "count": 9,
+  "sources": [
+    {
+      "id": "budget",
+      "name": "Budget papers",
+      "custodian": "The Treasury",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://budget.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The federal Budget, currently 2026–27, with a downloads page."
+    },
+    {
+      "id": "austender-ocds",
+      "name": "AusTender OCDS API",
+      "custodian": "Department of Finance",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://github.com/austender/austender-ocds-api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OCDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Commonwealth contract notices published since 1 January 2013, in the Open Contracting Data Standard."
+    },
+    {
+      "id": "austender-files",
+      "name": "AusTender contract notice files",
+      "custodian": "Department of Finance",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://data.gov.au/data/dataset/historical-australian-government-contract-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Yearly CSV files of the procurement contract notices published on AusTender, with a data dictionary."
+    },
+    {
+      "id": "grantconnect",
+      "name": "GrantConnect",
+      "custodian": "Department of Finance",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://www.grants.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Commonwealth grant opportunities and grant awards. Award reporting has been mandatory since 31 December 2017."
+    },
+    {
+      "id": "transparency-portal",
+      "name": "Transparency Portal",
+      "custodian": "Department of Finance",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://www.transparency.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Annual reports, corporate plans and Portfolio Budget Statements for Commonwealth entities, with datasets drawn from annual reports."
+    },
+    {
+      "id": "aec-transparency",
+      "name": "AEC Transparency Register",
+      "custodian": "Australian Electoral Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://transparency.aec.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Political finance disclosure returns, with exports of the annual and election return data."
+    },
+    {
+      "id": "acnc-register",
+      "name": "ACNC Registered Charities",
+      "custodian": "Australian Charities and Not-for-profits Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://data.gov.au/data/dataset/acnc-register",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "A weekly extract of the Charity Register covering registered Australian charities."
+    },
+    {
+      "id": "lobbyists",
+      "name": "Register of Lobbyists",
+      "custodian": "Australian Government",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://lobbyists.ag.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The Australian Government Register of Lobbyists."
+    },
+    {
+      "id": "aps-employment",
+      "name": "APS employment data",
+      "custodian": "Australian Public Service Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://www.apsc.gov.au/employment-data",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Twice-yearly releases on the public service workforce: demographics, classification, diversity and staff movement."
+    }
+  ]
+}

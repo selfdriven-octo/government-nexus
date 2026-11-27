@@ -1,0 +1,104 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "vic",
+    "name": "Victoria"
+  },
+  "count": 5,
+  "sources": [
+    {
+      "id": "datavic",
+      "name": "DataVic",
+      "custodian": "Victorian Government",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://discover.data.vic.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Victorian Government open data, searchable by keyword, organisation, category and format."
+    },
+    {
+      "id": "melbourne",
+      "name": "City of Melbourne Open Data",
+      "custodian": "City of Melbourne",
+      "jurisdiction": "local",
+      "located_in": "vic",
+      "domain": "front-doors",
+      "url": "https://data.melbourne.vic.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Council data including transport, sensor and business datasets, with an API."
+    },
+    {
+      "id": "datashare-vic",
+      "name": "DataShare",
+      "custodian": "Department of Energy, Environment and Climate Action",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://datashare.maps.vic.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Victorian spatial datasets, including Vicmap foundation data, planning schemes, bushfire extents and biodiversity."
+    },
+    {
+      "id": "transport-vic",
+      "name": "Transport Victoria Open Data Portal",
+      "custodian": "Department of Transport and Planning",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://opendata.transport.vic.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "GTFS"
+      ],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "GTFS Schedule timetables, GTFS Realtime feeds and road data for Victoria. Real-time feeds need a portal API key."
+    },
+    {
+      "id": "csa-vic",
+      "name": "Crime Statistics Agency",
+      "custodian": "Crime Statistics Agency Victoria",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.crimestatistics.vic.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Victorian recorded crime statistics."
+    }
+  ]
+}

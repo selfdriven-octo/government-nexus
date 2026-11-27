@@ -1,0 +1,285 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "services",
+    "title": "Services & Society"
+  },
+  "count": 16,
+  "sources": [
+    {
+      "id": "myhospitals-api",
+      "name": "MyHospitals API",
+      "custodian": "Australian Institute of Health and Welfare",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.aihw.gov.au/hospitals/other-resources/myhospitals-api",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Hospital-level measures and hospital locations as JSON or CSV, kept current with each MyHospitals release."
+    },
+    {
+      "id": "aihw",
+      "name": "AIHW reports and data",
+      "custodian": "Australian Institute of Health and Welfare",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.aihw.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "National health and welfare statistics, reports and data tables."
+    },
+    {
+      "id": "acara",
+      "name": "ACARA Data Access Program",
+      "custodian": "Australian Curriculum, Assessment and Reporting Authority",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.acara.edu.au/contact-us/acara-data-access",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "School profile, location and enrolment spreadsheets to download freely. NAPLAN results and finance data need a data request."
+    },
+    {
+      "id": "ndis",
+      "name": "NDIS data and insights",
+      "custodian": "National Disability Insurance Agency",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://dataresearch.ndis.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Participant, provider and payments datasets, with dashboards and reports."
+    },
+    {
+      "id": "rogs",
+      "name": "Report on Government Services",
+      "custodian": "Productivity Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.pc.gov.au/ongoing/report-on-government-services",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Yearly performance data for government services in every jurisdiction, with data downloads for the 2026 report."
+    },
+    {
+      "id": "closing-the-gap",
+      "name": "Closing the Gap Information Repository",
+      "custodian": "Productivity Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.pc.gov.au/closing-the-gap-data",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "A dashboard of the targets and indicators in the National Agreement on Closing the Gap, with the Annual Data Compilation Report."
+    },
+    {
+      "id": "dss-demographics",
+      "name": "DSS payment recipient demographics",
+      "custodian": "Department of Social Services",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://data.gov.au/data/dataset/dss-payment-demographic-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Quarterly counts of payment recipients by geography, age, sex and payment type."
+    },
+    {
+      "id": "aic",
+      "name": "AIC statistics",
+      "custodian": "Australian Institute of Criminology",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.aic.gov.au/statistics",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "National statistics on homicide, sexual offences, deaths in custody and cybercrime victimisation."
+    },
+    {
+      "id": "bitre",
+      "name": "BITRE statistics",
+      "custodian": "Bureau of Infrastructure and Transport Research Economics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.bitre.gov.au/statistics",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "National transport statistics, including road safety, aviation and freight."
+    },
+    {
+      "id": "trove",
+      "name": "Trove API",
+      "custodian": "National Library of Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://trove.nla.gov.au/about/create-something/using-api",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "Search and retrieve records from Trove's newspapers, books and images. Keys come through a Trove account, and commercial use needs approval."
+    },
+    {
+      "id": "tfnsw",
+      "name": "Transport for NSW Open Data Hub",
+      "custodian": "Transport for NSW",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://opendata.transport.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "Transport datasets and APIs for NSW. API users sign up for access keys."
+    },
+    {
+      "id": "bocsar",
+      "name": "BOCSAR open datasets",
+      "custodian": "NSW Bureau of Crime Statistics and Research",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://bocsar.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "NSW crime, court, sentencing and custody statistics, with downloadable incident and trend datasets."
+    },
+    {
+      "id": "nsw-planning",
+      "name": "NSW Planning Portal open data",
+      "custodian": "NSW Government",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.planningportal.nsw.gov.au/opendata",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Planning and environment datasets for NSW to find and download."
+    },
+    {
+      "id": "transport-vic",
+      "name": "Transport Victoria Open Data Portal",
+      "custodian": "Department of Transport and Planning",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://opendata.transport.vic.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "GTFS"
+      ],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "GTFS Schedule timetables, GTFS Realtime feeds and road data for Victoria. Real-time feeds need a portal API key."
+    },
+    {
+      "id": "csa-vic",
+      "name": "Crime Statistics Agency",
+      "custodian": "Crime Statistics Agency Victoria",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.crimestatistics.vic.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Victorian recorded crime statistics."
+    },
+    {
+      "id": "translink",
+      "name": "Translink open data",
+      "custodian": "Translink, Queensland Government",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://translink.com.au/about-translink/open-data",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "GTFS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "GTFS schedules and GTFS-Realtime feeds for South East Queensland and regional buses, with no key required."
+    }
+  ]
+}

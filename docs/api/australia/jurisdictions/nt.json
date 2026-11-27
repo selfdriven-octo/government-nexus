@@ -1,0 +1,30 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "nt",
+    "name": "Northern Territory"
+  },
+  "count": 1,
+  "sources": [
+    {
+      "id": "data-nt",
+      "name": "NT Open Data Portal",
+      "custodian": "Northern Territory Government",
+      "jurisdiction": "nt",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://data.nt.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Datasets released by Northern Territory Government agencies, with a way to request data that is not yet published."
+    }
+  ]
+}

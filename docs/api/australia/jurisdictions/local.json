@@ -1,0 +1,66 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "local",
+    "name": "Local government"
+  },
+  "count": 3,
+  "sources": [
+    {
+      "id": "melbourne",
+      "name": "City of Melbourne Open Data",
+      "custodian": "City of Melbourne",
+      "jurisdiction": "local",
+      "located_in": "vic",
+      "domain": "front-doors",
+      "url": "https://data.melbourne.vic.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Council data including transport, sensor and business datasets, with an API."
+    },
+    {
+      "id": "brisbane",
+      "name": "Brisbane Open Data",
+      "custodian": "Brisbane City Council",
+      "jurisdiction": "local",
+      "located_in": "qld",
+      "domain": "front-doors",
+      "url": "https://data.brisbane.qld.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Council datasets with API access and an API console."
+    },
+    {
+      "id": "sydney",
+      "name": "City of Sydney Data Hub",
+      "custodian": "City of Sydney",
+      "jurisdiction": "local",
+      "located_in": "nsw",
+      "domain": "front-doors",
+      "url": "https://data.cityofsydney.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Open data about the City of Sydney area, with a map tool."
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "economy",
+    "title": "People & Economy"
+  },
+  "count": 11,
+  "sources": [
+    {
+      "id": "abs-data-api",
+      "name": "ABS Data API",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/data-api-user-guide",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Machine-to-machine access to detailed ABS statistics, including economic, social and Census data, as XML, JSON or CSV."
+    },
+    {
+      "id": "abs-data-explorer",
+      "name": "ABS Data Explorer",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://explore.data.abs.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "A browser view of the data behind the ABS Data API."
+    },
+    {
+      "id": "abs-indicator-api",
+      "name": "ABS Indicator API",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/indicator-api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "Headline ABS statistics over an SDMX API. Access needs an API key requested from the ABS."
+    },
+    {
+      "id": "abs-datapacks",
+      "name": "Census DataPacks",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.abs.gov.au/census/find-census-data/datapacks",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Zipped Census tables for 2011, 2016 and 2021 at many geography levels, with boundary shapefiles."
+    },
+    {
+      "id": "rba-tables",
+      "name": "RBA Statistical Tables",
+      "custodian": "Reserve Bank of Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.rba.gov.au/statistics/tables/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Interest rates, exchange rates, money and credit, inflation and payments data as XLSX and CSV files."
+    },
+    {
+      "id": "apra-stats",
+      "name": "APRA statistics",
+      "custodian": "Australian Prudential Regulation Authority",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.apra.gov.au/statistics",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Regular statistical publications covering superannuation, general insurance and private health insurance."
+    },
+    {
+      "id": "ato-taxstats",
+      "name": "Taxation statistics",
+      "custodian": "Australian Taxation Office",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.ato.gov.au/about-ato/research-and-statistics/in-detail/taxation-statistics",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The ATO's yearly statistics drawn from tax returns, with archived editions."
+    },
+    {
+      "id": "abn-web-services",
+      "name": "ABN Lookup web services",
+      "custodian": "Australian Business Register",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://abr.business.gov.au/Tools/WebServices",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "Search public ABN records by ABN, ACN or name from your own application. Free, with registration for an authentication GUID."
+    },
+    {
+      "id": "abn-bulk-extract",
+      "name": "ABN Bulk Extract",
+      "custodian": "Australian Business Register",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://data.gov.au/data/dataset/abn-bulk-extract",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The public ABN Lookup data as downloadable XML files."
+    },
+    {
+      "id": "asic-companies",
+      "name": "ASIC Company Dataset",
+      "custodian": "Australian Securities and Investments Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://data.gov.au/data/dataset/asic-companies",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "A weekly snapshot of the Company Register: names, ACN, ABN, status and registration dates."
+    },
+    {
+      "id": "jobs-skills",
+      "name": "Jobs and Skills Australia data",
+      "custodian": "Jobs and Skills Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.jobsandskills.gov.au/data",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Labour market data by industry and occupation, including employment, earnings and workforce age."
+    }
+  ]
+}

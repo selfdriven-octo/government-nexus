@@ -1,0 +1,337 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "place",
+    "title": "Land, Sea & Climate"
+  },
+  "count": 19,
+  "sources": [
+    {
+      "id": "digital-atlas",
+      "name": "Digital Atlas of Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://digital.atlas.gov.au/",
+      "access": [
+        "Portal",
+        "Map",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Curated national datasets on geography, people, economy and environment to find, map and download by location or theme."
+    },
+    {
+      "id": "ga-catalogue",
+      "name": "Geoscience Australia Data and Publications",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://ecat.ga.gov.au/geonetwork/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "ISO 19115"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The agency's catalogue of datasets, web services, maps and publications, free to the public."
+    },
+    {
+      "id": "dea",
+      "name": "Digital Earth Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.dea.ga.gov.au/",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "OGC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Satellite imagery products for the continent as cloud-optimised files in a public AWS bucket, with OGC web services."
+    },
+    {
+      "id": "abs-geo",
+      "name": "ABS statistical geography services",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://geo.abs.gov.au/arcgis/rest/services",
+      "access": [
+        "API",
+        "Map"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Statistical geography boundaries, such as Local Government Areas, as ArcGIS REST map services."
+    },
+    {
+      "id": "gnaf",
+      "name": "G-NAF, the Geocoded National Address File",
+      "custodian": "Department of Industry, Science and Resources",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.gov.au/data/dataset/geocoded-national-address-file-g-naf",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "About 15.7 million geocoded Australian addresses, updated quarterly under the Open G-NAF licence."
+    },
+    {
+      "id": "elvis",
+      "name": "Elvis elevation and depth",
+      "custodian": "Foundation Spatial Data Framework",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://elevation.fsdf.org.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Find and download elevation and seabed depth data for an area you choose."
+    },
+    {
+      "id": "bom",
+      "name": "Bureau of Meteorology data services",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.bom.gov.au/resources/data-services",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Free forecast, warning and observation products for non-commercial use, free climate and water archives, and paid real-time feeds."
+    },
+    {
+      "id": "greenhouse-accounts",
+      "name": "National Greenhouse Accounts",
+      "custodian": "Department of Climate Change, Energy, the Environment and Water",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://greenhouseaccounts.climatechange.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Australia's greenhouse gas emissions data since 1990, with projections."
+    },
+    {
+      "id": "cer",
+      "name": "Clean Energy Regulator reports and data",
+      "custodian": "Clean Energy Regulator",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://cer.gov.au/markets/reports-and-data",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Datasets and registers for carbon credit units, the Renewable Energy Target, emissions reporting and the Safeguard Mechanism."
+    },
+    {
+      "id": "energy-statistics",
+      "name": "Australian Energy Statistics",
+      "custodian": "Department of Climate Change, Energy, the Environment and Water",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.energy.gov.au/energy-data/australian-energy-statistics",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "The official yearly tables of Australian energy consumption, production and trade."
+    },
+    {
+      "id": "ala",
+      "name": "Atlas of Living Australia",
+      "custodian": "CSIRO, supported by NCRIS",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.ala.org.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "More than 100 million species occurrence records, with R and Python packages for programmatic access."
+    },
+    {
+      "id": "aodn",
+      "name": "AODN Portal",
+      "custodian": "Australian Ocean Data Network",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://portal.aodn.org.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Australian ocean and climate science data."
+    },
+    {
+      "id": "csiro-dap",
+      "name": "CSIRO Data Access Portal",
+      "custodian": "CSIRO",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.csiro.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "CSIRO's published research data collections."
+    },
+    {
+      "id": "aadc",
+      "name": "Australian Antarctic Data Centre",
+      "custodian": "Australian Antarctic Division",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.aad.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Data from Australia's Antarctic and Southern Ocean science."
+    },
+    {
+      "id": "seed-nsw",
+      "name": "SEED",
+      "custodian": "NSW Government",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.seed.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "Map",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "NSW environmental datasets to search and download, with the SEED map and BioNet Atlas."
+    },
+    {
+      "id": "datashare-vic",
+      "name": "DataShare",
+      "custodian": "Department of Energy, Environment and Climate Action",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://datashare.maps.vic.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Victorian spatial datasets, including Vicmap foundation data, planning schemes, bushfire extents and biodiversity."
+    },
+    {
+      "id": "qspatial",
+      "name": "QSpatial",
+      "custodian": "Queensland Government",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://qldspatial.information.qld.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Find, view and download Queensland spatial data for an area you choose."
+    },
+    {
+      "id": "location-sa",
+      "name": "Location SA",
+      "custodian": "Government of South Australia",
+      "jurisdiction": "sa",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://location.sa.gov.au/",
+      "access": [
+        "Portal",
+        "Map"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "South Australian geospatial data on addresses, land, heritage places, natural resources and roads, with downloads through Data.SA."
+    },
+    {
+      "id": "actmapi",
+      "name": "ACTmapi",
+      "custodian": "ACT Government",
+      "jurisdiction": "act",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.actmapi.act.gov.au/",
+      "access": [
+        "Map"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The ACT Government's interactive spatial data portal."
+    }
+  ]
+}

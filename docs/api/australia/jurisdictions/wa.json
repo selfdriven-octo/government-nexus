@@ -1,0 +1,30 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "wa",
+    "name": "Western Australia"
+  },
+  "count": 1,
+  "sources": [
+    {
+      "id": "data-wa",
+      "name": "Data WA",
+      "custodian": "Government of Western Australia",
+      "jurisdiction": "wa",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://www.data.wa.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Western Australian Government datasets, organised into 19 themes."
+    }
+  ]
+}

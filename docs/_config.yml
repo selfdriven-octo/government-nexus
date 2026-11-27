@@ -1,0 +1,16 @@
+title: "government.nexus"
+description: "A Nexus for Intelligent Governance. A directory of the open data governments already publish, starting with Australia."
+baseurl: ""
+url: "https://www.government.nexus"
+defaults:
+  - scope:
+      path: "pages"
+      type: "pages"
+    values:
+      layout: default
+include:
+  - .well-known
+  - llms.txt
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag

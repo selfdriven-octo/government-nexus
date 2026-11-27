@@ -1,0 +1,282 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "front-doors",
+    "title": "Front Doors"
+  },
+  "count": 15,
+  "sources": [
+    {
+      "id": "data-gov-au",
+      "name": "data.gov.au",
+      "custodian": "Australian Government",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://data.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The national catalogue. It holds Commonwealth datasets and harvests records from state, territory and local portals."
+    },
+    {
+      "id": "dataplace",
+      "name": "Dataplace and the Australian Government Data Catalogue",
+      "custodian": "Office of the National Data Commissioner",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://www.dataplace.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Search data assets held by Commonwealth agencies, open and restricted, and request access under the DATA Scheme."
+    },
+    {
+      "id": "regional-data-hub",
+      "name": "Regional Data Hub catalogue",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications and the Arts",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://catalogue.data.infrastructure.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "A curated gateway to infrastructure, regional and transport data from many publishers."
+    },
+    {
+      "id": "research-data-australia",
+      "name": "Research Data Australia",
+      "custodian": "Australian Research Data Commons",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://researchdata.edu.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Finds research data from Australian research organisations, government agencies and cultural institutions."
+    },
+    {
+      "id": "data-nsw",
+      "name": "Data.NSW",
+      "custodian": "NSW Government",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://data.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The main portal for NSW Government open data."
+    },
+    {
+      "id": "datavic",
+      "name": "DataVic",
+      "custodian": "Victorian Government",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://discover.data.vic.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Victorian Government open data, searchable by keyword, organisation, category and format."
+    },
+    {
+      "id": "data-qld",
+      "name": "Queensland Government Open Data Portal",
+      "custodian": "Queensland Government",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://www.data.qld.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Queensland Government datasets, reachable through web pages or an API."
+    },
+    {
+      "id": "data-wa",
+      "name": "Data WA",
+      "custodian": "Government of Western Australia",
+      "jurisdiction": "wa",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://www.data.wa.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Western Australian Government datasets, organised into 19 themes."
+    },
+    {
+      "id": "data-sa",
+      "name": "Data.SA",
+      "custodian": "Government of South Australia",
+      "jurisdiction": "sa",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://data.sa.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "South Australian Government open data, with a CKAN API."
+    },
+    {
+      "id": "listdata-tas",
+      "name": "LISTdata Open Data",
+      "custodian": "Department of Natural Resources and Environment Tasmania",
+      "jurisdiction": "tas",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://listdata.thelist.tas.gov.au/opendata/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Tasmania's location datasets as open downloads. Tasmanian agencies also publish through data.gov.au."
+    },
+    {
+      "id": "data-act",
+      "name": "dataACT",
+      "custodian": "ACT Government",
+      "jurisdiction": "act",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://www.data.act.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "Socrata"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "ACT Government open data, with datasets, APIs and developer tools."
+    },
+    {
+      "id": "data-nt",
+      "name": "NT Open Data Portal",
+      "custodian": "Northern Territory Government",
+      "jurisdiction": "nt",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://data.nt.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Datasets released by Northern Territory Government agencies, with a way to request data that is not yet published."
+    },
+    {
+      "id": "melbourne",
+      "name": "City of Melbourne Open Data",
+      "custodian": "City of Melbourne",
+      "jurisdiction": "local",
+      "located_in": "vic",
+      "domain": "front-doors",
+      "url": "https://data.melbourne.vic.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Council data including transport, sensor and business datasets, with an API."
+    },
+    {
+      "id": "brisbane",
+      "name": "Brisbane Open Data",
+      "custodian": "Brisbane City Council",
+      "jurisdiction": "local",
+      "located_in": "qld",
+      "domain": "front-doors",
+      "url": "https://data.brisbane.qld.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Council datasets with API access and an API console."
+    },
+    {
+      "id": "sydney",
+      "name": "City of Sydney Data Hub",
+      "custodian": "City of Sydney",
+      "jurisdiction": "local",
+      "located_in": "nsw",
+      "domain": "front-doors",
+      "url": "https://data.cityofsydney.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Open data about the City of Sydney area, with a map tool."
+    }
+  ]
+}

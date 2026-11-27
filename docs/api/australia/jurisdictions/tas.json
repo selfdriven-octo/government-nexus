@@ -1,0 +1,29 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "tas",
+    "name": "Tasmania"
+  },
+  "count": 1,
+  "sources": [
+    {
+      "id": "listdata-tas",
+      "name": "LISTdata Open Data",
+      "custodian": "Department of Natural Resources and Environment Tasmania",
+      "jurisdiction": "tas",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://listdata.thelist.tas.gov.au/opendata/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Tasmania's location datasets as open downloads. Tasmanian agencies also publish through data.gov.au."
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "nsw",
+    "name": "New South Wales"
+  },
+  "count": 8,
+  "sources": [
+    {
+      "id": "data-nsw",
+      "name": "Data.NSW",
+      "custodian": "NSW Government",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://data.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The main portal for NSW Government open data."
+    },
+    {
+      "id": "sydney",
+      "name": "City of Sydney Data Hub",
+      "custodian": "City of Sydney",
+      "jurisdiction": "local",
+      "located_in": "nsw",
+      "domain": "front-doors",
+      "url": "https://data.cityofsydney.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Open data about the City of Sydney area, with a map tool."
+    },
+    {
+      "id": "nsw-hansard-api",
+      "name": "NSW Hansard API",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-api",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Daily Hansard transcripts, tables of contents and fragments by topic or bill, covering September 1991 to the present."
+    },
+    {
+      "id": "nsw-legislation",
+      "name": "NSW legislation",
+      "custodian": "NSW Parliamentary Counsel's Office",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://legislation.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "In force and repealed NSW legislation with history notes, and XML export including bulk downloads."
+    },
+    {
+      "id": "seed-nsw",
+      "name": "SEED",
+      "custodian": "NSW Government",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.seed.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "Map",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "NSW environmental datasets to search and download, with the SEED map and BioNet Atlas."
+    },
+    {
+      "id": "tfnsw",
+      "name": "Transport for NSW Open Data Hub",
+      "custodian": "Transport for NSW",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://opendata.transport.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "Transport datasets and APIs for NSW. API users sign up for access keys."
+    },
+    {
+      "id": "bocsar",
+      "name": "BOCSAR open datasets",
+      "custodian": "NSW Bureau of Crime Statistics and Research",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://bocsar.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "NSW crime, court, sentencing and custody statistics, with downloadable incident and trend datasets."
+    },
+    {
+      "id": "nsw-planning",
+      "name": "NSW Planning Portal open data",
+      "custodian": "NSW Government",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.planningportal.nsw.gov.au/opendata",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Planning and environment datasets for NSW to find and download."
+    }
+  ]
+}

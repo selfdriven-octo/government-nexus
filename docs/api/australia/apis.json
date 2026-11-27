@@ -1,0 +1,428 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "description": "Sources that expose a machine API.",
+  "count": 23,
+  "sources": [
+    {
+      "id": "data-gov-au",
+      "name": "data.gov.au",
+      "custodian": "Australian Government",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://data.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The national catalogue. It holds Commonwealth datasets and harvests records from state, territory and local portals."
+    },
+    {
+      "id": "data-nsw",
+      "name": "Data.NSW",
+      "custodian": "NSW Government",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://data.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The main portal for NSW Government open data."
+    },
+    {
+      "id": "datavic",
+      "name": "DataVic",
+      "custodian": "Victorian Government",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://discover.data.vic.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Victorian Government open data, searchable by keyword, organisation, category and format."
+    },
+    {
+      "id": "data-qld",
+      "name": "Queensland Government Open Data Portal",
+      "custodian": "Queensland Government",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://www.data.qld.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Queensland Government datasets, reachable through web pages or an API."
+    },
+    {
+      "id": "data-sa",
+      "name": "Data.SA",
+      "custodian": "Government of South Australia",
+      "jurisdiction": "sa",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://data.sa.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "South Australian Government open data, with a CKAN API."
+    },
+    {
+      "id": "data-act",
+      "name": "dataACT",
+      "custodian": "ACT Government",
+      "jurisdiction": "act",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://www.data.act.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "Socrata"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "ACT Government open data, with datasets, APIs and developer tools."
+    },
+    {
+      "id": "melbourne",
+      "name": "City of Melbourne Open Data",
+      "custodian": "City of Melbourne",
+      "jurisdiction": "local",
+      "located_in": "vic",
+      "domain": "front-doors",
+      "url": "https://data.melbourne.vic.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Council data including transport, sensor and business datasets, with an API."
+    },
+    {
+      "id": "brisbane",
+      "name": "Brisbane Open Data",
+      "custodian": "Brisbane City Council",
+      "jurisdiction": "local",
+      "located_in": "qld",
+      "domain": "front-doors",
+      "url": "https://data.brisbane.qld.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Council datasets with API access and an API console."
+    },
+    {
+      "id": "abs-data-api",
+      "name": "ABS Data API",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/data-api-user-guide",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Machine-to-machine access to detailed ABS statistics, including economic, social and Census data, as XML, JSON or CSV."
+    },
+    {
+      "id": "abs-indicator-api",
+      "name": "ABS Indicator API",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/indicator-api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "Headline ABS statistics over an SDMX API. Access needs an API key requested from the ABS."
+    },
+    {
+      "id": "abn-web-services",
+      "name": "ABN Lookup web services",
+      "custodian": "Australian Business Register",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://abr.business.gov.au/Tools/WebServices",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "Search public ABN records by ABN, ACN or name from your own application. Free, with registration for an authentication GUID."
+    },
+    {
+      "id": "austender-ocds",
+      "name": "AusTender OCDS API",
+      "custodian": "Department of Finance",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://github.com/austender/austender-ocds-api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OCDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Commonwealth contract notices published since 1 January 2013, in the Open Contracting Data Standard."
+    },
+    {
+      "id": "legislation",
+      "name": "Federal Register of Legislation",
+      "custodian": "Office of Parliamentary Counsel",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://www.legislation.gov.au/",
+      "access": [
+        "Portal",
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Commonwealth Acts and legislative instruments. Most content is reusable under a Creative Commons licence, and the Register provides an API."
+    },
+    {
+      "id": "nsw-hansard-api",
+      "name": "NSW Hansard API",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-api",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Daily Hansard transcripts, tables of contents and fragments by topic or bill, covering September 1991 to the present."
+    },
+    {
+      "id": "sa-parliament-api",
+      "name": "SA Parliament public API",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://hansardsearch.parliament.sa.gov.au/docs/api/index.html",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "A public API for South Australian parliamentary records, documented as an OpenAPI specification."
+    },
+    {
+      "id": "dea",
+      "name": "Digital Earth Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.dea.ga.gov.au/",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "OGC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Satellite imagery products for the continent as cloud-optimised files in a public AWS bucket, with OGC web services."
+    },
+    {
+      "id": "abs-geo",
+      "name": "ABS statistical geography services",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://geo.abs.gov.au/arcgis/rest/services",
+      "access": [
+        "API",
+        "Map"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Statistical geography boundaries, such as Local Government Areas, as ArcGIS REST map services."
+    },
+    {
+      "id": "ala",
+      "name": "Atlas of Living Australia",
+      "custodian": "CSIRO, supported by NCRIS",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.ala.org.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "More than 100 million species occurrence records, with R and Python packages for programmatic access."
+    },
+    {
+      "id": "myhospitals-api",
+      "name": "MyHospitals API",
+      "custodian": "Australian Institute of Health and Welfare",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.aihw.gov.au/hospitals/other-resources/myhospitals-api",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Hospital-level measures and hospital locations as JSON or CSV, kept current with each MyHospitals release."
+    },
+    {
+      "id": "trove",
+      "name": "Trove API",
+      "custodian": "National Library of Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://trove.nla.gov.au/about/create-something/using-api",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "Search and retrieve records from Trove's newspapers, books and images. Keys come through a Trove account, and commercial use needs approval."
+    },
+    {
+      "id": "tfnsw",
+      "name": "Transport for NSW Open Data Hub",
+      "custodian": "Transport for NSW",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://opendata.transport.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "Transport datasets and APIs for NSW. API users sign up for access keys."
+    },
+    {
+      "id": "transport-vic",
+      "name": "Transport Victoria Open Data Portal",
+      "custodian": "Department of Transport and Planning",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://opendata.transport.vic.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "GTFS"
+      ],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "GTFS Schedule timetables, GTFS Realtime feeds and road data for Victoria. Real-time feeds need a portal API key."
+    },
+    {
+      "id": "translink",
+      "name": "Translink open data",
+      "custodian": "Translink, Queensland Government",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://translink.com.au/about-translink/open-data",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "GTFS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "GTFS schedules and GTFS-Realtime feeds for South East Queensland and regional buses, with no key required."
+    }
+  ]
+}

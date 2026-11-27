@@ -1,0 +1,66 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "sa",
+    "name": "South Australia"
+  },
+  "count": 3,
+  "sources": [
+    {
+      "id": "data-sa",
+      "name": "Data.SA",
+      "custodian": "Government of South Australia",
+      "jurisdiction": "sa",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://data.sa.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "South Australian Government open data, with a CKAN API."
+    },
+    {
+      "id": "sa-parliament-api",
+      "name": "SA Parliament public API",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://hansardsearch.parliament.sa.gov.au/docs/api/index.html",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "A public API for South Australian parliamentary records, documented as an OpenAPI specification."
+    },
+    {
+      "id": "location-sa",
+      "name": "Location SA",
+      "custodian": "Government of South Australia",
+      "jurisdiction": "sa",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://location.sa.gov.au/",
+      "access": [
+        "Portal",
+        "Map"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "South Australian geospatial data on addresses, land, heritage places, natural resources and roads, with downloads through Data.SA."
+    }
+  ]
+}

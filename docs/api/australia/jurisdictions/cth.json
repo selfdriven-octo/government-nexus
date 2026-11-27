@@ -1,0 +1,896 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "cth",
+    "name": "Commonwealth"
+  },
+  "count": 53,
+  "sources": [
+    {
+      "id": "data-gov-au",
+      "name": "data.gov.au",
+      "custodian": "Australian Government",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://data.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The national catalogue. It holds Commonwealth datasets and harvests records from state, territory and local portals."
+    },
+    {
+      "id": "dataplace",
+      "name": "Dataplace and the Australian Government Data Catalogue",
+      "custodian": "Office of the National Data Commissioner",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://www.dataplace.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Search data assets held by Commonwealth agencies, open and restricted, and request access under the DATA Scheme."
+    },
+    {
+      "id": "regional-data-hub",
+      "name": "Regional Data Hub catalogue",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications and the Arts",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://catalogue.data.infrastructure.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "A curated gateway to infrastructure, regional and transport data from many publishers."
+    },
+    {
+      "id": "research-data-australia",
+      "name": "Research Data Australia",
+      "custodian": "Australian Research Data Commons",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://researchdata.edu.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Finds research data from Australian research organisations, government agencies and cultural institutions."
+    },
+    {
+      "id": "abs-data-api",
+      "name": "ABS Data API",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/data-api-user-guide",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Machine-to-machine access to detailed ABS statistics, including economic, social and Census data, as XML, JSON or CSV."
+    },
+    {
+      "id": "abs-data-explorer",
+      "name": "ABS Data Explorer",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://explore.data.abs.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "A browser view of the data behind the ABS Data API."
+    },
+    {
+      "id": "abs-indicator-api",
+      "name": "ABS Indicator API",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/indicator-api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "Headline ABS statistics over an SDMX API. Access needs an API key requested from the ABS."
+    },
+    {
+      "id": "abs-datapacks",
+      "name": "Census DataPacks",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.abs.gov.au/census/find-census-data/datapacks",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Zipped Census tables for 2011, 2016 and 2021 at many geography levels, with boundary shapefiles."
+    },
+    {
+      "id": "rba-tables",
+      "name": "RBA Statistical Tables",
+      "custodian": "Reserve Bank of Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.rba.gov.au/statistics/tables/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Interest rates, exchange rates, money and credit, inflation and payments data as XLSX and CSV files."
+    },
+    {
+      "id": "apra-stats",
+      "name": "APRA statistics",
+      "custodian": "Australian Prudential Regulation Authority",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.apra.gov.au/statistics",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Regular statistical publications covering superannuation, general insurance and private health insurance."
+    },
+    {
+      "id": "ato-taxstats",
+      "name": "Taxation statistics",
+      "custodian": "Australian Taxation Office",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.ato.gov.au/about-ato/research-and-statistics/in-detail/taxation-statistics",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The ATO's yearly statistics drawn from tax returns, with archived editions."
+    },
+    {
+      "id": "abn-web-services",
+      "name": "ABN Lookup web services",
+      "custodian": "Australian Business Register",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://abr.business.gov.au/Tools/WebServices",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "Search public ABN records by ABN, ACN or name from your own application. Free, with registration for an authentication GUID."
+    },
+    {
+      "id": "abn-bulk-extract",
+      "name": "ABN Bulk Extract",
+      "custodian": "Australian Business Register",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://data.gov.au/data/dataset/abn-bulk-extract",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The public ABN Lookup data as downloadable XML files."
+    },
+    {
+      "id": "asic-companies",
+      "name": "ASIC Company Dataset",
+      "custodian": "Australian Securities and Investments Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://data.gov.au/data/dataset/asic-companies",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "A weekly snapshot of the Company Register: names, ACN, ABN, status and registration dates."
+    },
+    {
+      "id": "jobs-skills",
+      "name": "Jobs and Skills Australia data",
+      "custodian": "Jobs and Skills Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "economy",
+      "url": "https://www.jobsandskills.gov.au/data",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Labour market data by industry and occupation, including employment, earnings and workforce age."
+    },
+    {
+      "id": "budget",
+      "name": "Budget papers",
+      "custodian": "The Treasury",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://budget.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The federal Budget, currently 2026–27, with a downloads page."
+    },
+    {
+      "id": "austender-ocds",
+      "name": "AusTender OCDS API",
+      "custodian": "Department of Finance",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://github.com/austender/austender-ocds-api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OCDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Commonwealth contract notices published since 1 January 2013, in the Open Contracting Data Standard."
+    },
+    {
+      "id": "austender-files",
+      "name": "AusTender contract notice files",
+      "custodian": "Department of Finance",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://data.gov.au/data/dataset/historical-australian-government-contract-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Yearly CSV files of the procurement contract notices published on AusTender, with a data dictionary."
+    },
+    {
+      "id": "grantconnect",
+      "name": "GrantConnect",
+      "custodian": "Department of Finance",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://www.grants.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Commonwealth grant opportunities and grant awards. Award reporting has been mandatory since 31 December 2017."
+    },
+    {
+      "id": "transparency-portal",
+      "name": "Transparency Portal",
+      "custodian": "Department of Finance",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://www.transparency.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Annual reports, corporate plans and Portfolio Budget Statements for Commonwealth entities, with datasets drawn from annual reports."
+    },
+    {
+      "id": "aec-transparency",
+      "name": "AEC Transparency Register",
+      "custodian": "Australian Electoral Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://transparency.aec.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Political finance disclosure returns, with exports of the annual and election return data."
+    },
+    {
+      "id": "acnc-register",
+      "name": "ACNC Registered Charities",
+      "custodian": "Australian Charities and Not-for-profits Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://data.gov.au/data/dataset/acnc-register",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "A weekly extract of the Charity Register covering registered Australian charities."
+    },
+    {
+      "id": "lobbyists",
+      "name": "Register of Lobbyists",
+      "custodian": "Australian Government",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://lobbyists.ag.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The Australian Government Register of Lobbyists."
+    },
+    {
+      "id": "aps-employment",
+      "name": "APS employment data",
+      "custodian": "Australian Public Service Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "money",
+      "url": "https://www.apsc.gov.au/employment-data",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Twice-yearly releases on the public service workforce: demographics, classification, diversity and staff movement."
+    },
+    {
+      "id": "legislation",
+      "name": "Federal Register of Legislation",
+      "custodian": "Office of Parliamentary Counsel",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://www.legislation.gov.au/",
+      "access": [
+        "Portal",
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Commonwealth Acts and legislative instruments. Most content is reusable under a Creative Commons licence, and the Register provides an API."
+    },
+    {
+      "id": "parlinfo",
+      "name": "ParlInfo and Hansard",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://parlinfo.aph.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The Parliament's search database. Hansard is published as one XML file per sitting day, alongside the official PDF."
+    },
+    {
+      "id": "aec-results",
+      "name": "AEC election results",
+      "custodian": "Australian Electoral Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://results.aec.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The Tally Room archive: official results for federal elections from 2001 to 2025, the 2023 referendum and by-elections, with CSV download files."
+    },
+    {
+      "id": "aec-media-feed",
+      "name": "AEC media feed",
+      "custodian": "Australian Electoral Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://www.aec.gov.au/media/mediafeed/",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "EML"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Progressive results as XML messages on an FTP site, refreshed every 90 seconds on election night."
+    },
+    {
+      "id": "aec-boundaries",
+      "name": "Federal electoral boundaries",
+      "custodian": "Australian Electoral Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://www.aec.gov.au/Electorates/gis/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Federal electoral boundary data in ESRI shapefile and MapInfo formats, free to download under a data licence."
+    },
+    {
+      "id": "digital-atlas",
+      "name": "Digital Atlas of Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://digital.atlas.gov.au/",
+      "access": [
+        "Portal",
+        "Map",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Curated national datasets on geography, people, economy and environment to find, map and download by location or theme."
+    },
+    {
+      "id": "ga-catalogue",
+      "name": "Geoscience Australia Data and Publications",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://ecat.ga.gov.au/geonetwork/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "ISO 19115"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The agency's catalogue of datasets, web services, maps and publications, free to the public."
+    },
+    {
+      "id": "dea",
+      "name": "Digital Earth Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.dea.ga.gov.au/",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "OGC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Satellite imagery products for the continent as cloud-optimised files in a public AWS bucket, with OGC web services."
+    },
+    {
+      "id": "abs-geo",
+      "name": "ABS statistical geography services",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://geo.abs.gov.au/arcgis/rest/services",
+      "access": [
+        "API",
+        "Map"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Statistical geography boundaries, such as Local Government Areas, as ArcGIS REST map services."
+    },
+    {
+      "id": "gnaf",
+      "name": "G-NAF, the Geocoded National Address File",
+      "custodian": "Department of Industry, Science and Resources",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.gov.au/data/dataset/geocoded-national-address-file-g-naf",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "About 15.7 million geocoded Australian addresses, updated quarterly under the Open G-NAF licence."
+    },
+    {
+      "id": "elvis",
+      "name": "Elvis elevation and depth",
+      "custodian": "Foundation Spatial Data Framework",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://elevation.fsdf.org.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Find and download elevation and seabed depth data for an area you choose."
+    },
+    {
+      "id": "bom",
+      "name": "Bureau of Meteorology data services",
+      "custodian": "Bureau of Meteorology",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.bom.gov.au/resources/data-services",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Free forecast, warning and observation products for non-commercial use, free climate and water archives, and paid real-time feeds."
+    },
+    {
+      "id": "greenhouse-accounts",
+      "name": "National Greenhouse Accounts",
+      "custodian": "Department of Climate Change, Energy, the Environment and Water",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://greenhouseaccounts.climatechange.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Australia's greenhouse gas emissions data since 1990, with projections."
+    },
+    {
+      "id": "cer",
+      "name": "Clean Energy Regulator reports and data",
+      "custodian": "Clean Energy Regulator",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://cer.gov.au/markets/reports-and-data",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Datasets and registers for carbon credit units, the Renewable Energy Target, emissions reporting and the Safeguard Mechanism."
+    },
+    {
+      "id": "energy-statistics",
+      "name": "Australian Energy Statistics",
+      "custodian": "Department of Climate Change, Energy, the Environment and Water",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.energy.gov.au/energy-data/australian-energy-statistics",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "The official yearly tables of Australian energy consumption, production and trade."
+    },
+    {
+      "id": "ala",
+      "name": "Atlas of Living Australia",
+      "custodian": "CSIRO, supported by NCRIS",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.ala.org.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "More than 100 million species occurrence records, with R and Python packages for programmatic access."
+    },
+    {
+      "id": "aodn",
+      "name": "AODN Portal",
+      "custodian": "Australian Ocean Data Network",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://portal.aodn.org.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Australian ocean and climate science data."
+    },
+    {
+      "id": "csiro-dap",
+      "name": "CSIRO Data Access Portal",
+      "custodian": "CSIRO",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.csiro.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "CSIRO's published research data collections."
+    },
+    {
+      "id": "aadc",
+      "name": "Australian Antarctic Data Centre",
+      "custodian": "Australian Antarctic Division",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.aad.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Data from Australia's Antarctic and Southern Ocean science."
+    },
+    {
+      "id": "myhospitals-api",
+      "name": "MyHospitals API",
+      "custodian": "Australian Institute of Health and Welfare",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.aihw.gov.au/hospitals/other-resources/myhospitals-api",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Hospital-level measures and hospital locations as JSON or CSV, kept current with each MyHospitals release."
+    },
+    {
+      "id": "aihw",
+      "name": "AIHW reports and data",
+      "custodian": "Australian Institute of Health and Welfare",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.aihw.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "National health and welfare statistics, reports and data tables."
+    },
+    {
+      "id": "acara",
+      "name": "ACARA Data Access Program",
+      "custodian": "Australian Curriculum, Assessment and Reporting Authority",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.acara.edu.au/contact-us/acara-data-access",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "School profile, location and enrolment spreadsheets to download freely. NAPLAN results and finance data need a data request."
+    },
+    {
+      "id": "ndis",
+      "name": "NDIS data and insights",
+      "custodian": "National Disability Insurance Agency",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://dataresearch.ndis.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Participant, provider and payments datasets, with dashboards and reports."
+    },
+    {
+      "id": "rogs",
+      "name": "Report on Government Services",
+      "custodian": "Productivity Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.pc.gov.au/ongoing/report-on-government-services",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Yearly performance data for government services in every jurisdiction, with data downloads for the 2026 report."
+    },
+    {
+      "id": "closing-the-gap",
+      "name": "Closing the Gap Information Repository",
+      "custodian": "Productivity Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.pc.gov.au/closing-the-gap-data",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "A dashboard of the targets and indicators in the National Agreement on Closing the Gap, with the Annual Data Compilation Report."
+    },
+    {
+      "id": "dss-demographics",
+      "name": "DSS payment recipient demographics",
+      "custodian": "Department of Social Services",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://data.gov.au/data/dataset/dss-payment-demographic-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Quarterly counts of payment recipients by geography, age, sex and payment type."
+    },
+    {
+      "id": "aic",
+      "name": "AIC statistics",
+      "custodian": "Australian Institute of Criminology",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.aic.gov.au/statistics",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "National statistics on homicide, sexual offences, deaths in custody and cybercrime victimisation."
+    },
+    {
+      "id": "bitre",
+      "name": "BITRE statistics",
+      "custodian": "Bureau of Infrastructure and Transport Research Economics",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://www.bitre.gov.au/statistics",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "National transport statistics, including road safety, aviation and freight."
+    },
+    {
+      "id": "trove",
+      "name": "Trove API",
+      "custodian": "National Library of Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://trove.nla.gov.au/about/create-something/using-api",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "Search and retrieve records from Trove's newspapers, books and images. Keys come through a Trove account, and commercial use needs approval."
+    }
+  ]
+}

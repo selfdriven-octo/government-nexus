@@ -1,0 +1,85 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "qld",
+    "name": "Queensland"
+  },
+  "count": 4,
+  "sources": [
+    {
+      "id": "data-qld",
+      "name": "Queensland Government Open Data Portal",
+      "custodian": "Queensland Government",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://www.data.qld.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Queensland Government datasets, reachable through web pages or an API."
+    },
+    {
+      "id": "brisbane",
+      "name": "Brisbane Open Data",
+      "custodian": "Brisbane City Council",
+      "jurisdiction": "local",
+      "located_in": "qld",
+      "domain": "front-doors",
+      "url": "https://data.brisbane.qld.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Council datasets with API access and an API console."
+    },
+    {
+      "id": "qspatial",
+      "name": "QSpatial",
+      "custodian": "Queensland Government",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://qldspatial.information.qld.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Find, view and download Queensland spatial data for an area you choose."
+    },
+    {
+      "id": "translink",
+      "name": "Translink open data",
+      "custodian": "Translink, Queensland Government",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "services",
+      "url": "https://translink.com.au/about-translink/open-data",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "GTFS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "GTFS schedules and GTFS-Realtime feeds for South East Queensland and regional buses, with no key required."
+    }
+  ]
+}

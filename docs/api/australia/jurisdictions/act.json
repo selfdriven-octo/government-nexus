@@ -1,0 +1,49 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "act",
+    "name": "Australian Capital Territory"
+  },
+  "count": 2,
+  "sources": [
+    {
+      "id": "data-act",
+      "name": "dataACT",
+      "custodian": "ACT Government",
+      "jurisdiction": "act",
+      "located_in": null,
+      "domain": "front-doors",
+      "url": "https://www.data.act.gov.au/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "Socrata"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "ACT Government open data, with datasets, APIs and developer tools."
+    },
+    {
+      "id": "actmapi",
+      "name": "ACTmapi",
+      "custodian": "ACT Government",
+      "jurisdiction": "act",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.actmapi.act.gov.au/",
+      "access": [
+        "Map"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The ACT Government's interactive spatial data portal."
+    }
+  ]
+}

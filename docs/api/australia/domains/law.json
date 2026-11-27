@@ -1,0 +1,147 @@
+{
+  "name": "government.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "law",
+    "title": "Law & Democracy"
+  },
+  "count": 8,
+  "sources": [
+    {
+      "id": "legislation",
+      "name": "Federal Register of Legislation",
+      "custodian": "Office of Parliamentary Counsel",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://www.legislation.gov.au/",
+      "access": [
+        "Portal",
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Commonwealth Acts and legislative instruments. Most content is reusable under a Creative Commons licence, and the Register provides an API."
+    },
+    {
+      "id": "parlinfo",
+      "name": "ParlInfo and Hansard",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://parlinfo.aph.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The Parliament's search database. Hansard is published as one XML file per sitting day, alongside the official PDF."
+    },
+    {
+      "id": "aec-results",
+      "name": "AEC election results",
+      "custodian": "Australian Electoral Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://results.aec.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The Tally Room archive: official results for federal elections from 2001 to 2025, the 2023 referendum and by-elections, with CSV download files."
+    },
+    {
+      "id": "aec-media-feed",
+      "name": "AEC media feed",
+      "custodian": "Australian Electoral Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://www.aec.gov.au/media/mediafeed/",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "EML"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Progressive results as XML messages on an FTP site, refreshed every 90 seconds on election night."
+    },
+    {
+      "id": "aec-boundaries",
+      "name": "Federal electoral boundaries",
+      "custodian": "Australian Electoral Commission",
+      "jurisdiction": "cth",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://www.aec.gov.au/Electorates/gis/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Federal electoral boundary data in ESRI shapefile and MapInfo formats, free to download under a data licence."
+    },
+    {
+      "id": "nsw-hansard-api",
+      "name": "NSW Hansard API",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-api",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Daily Hansard transcripts, tables of contents and fragments by topic or bill, covering September 1991 to the present."
+    },
+    {
+      "id": "nsw-legislation",
+      "name": "NSW legislation",
+      "custodian": "NSW Parliamentary Counsel's Office",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://legislation.nsw.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "In force and repealed NSW legislation with history notes, and XML export including bulk downloads."
+    },
+    {
+      "id": "sa-parliament-api",
+      "name": "SA Parliament public API",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "located_in": null,
+      "domain": "law",
+      "url": "https://hansardsearch.parliament.sa.gov.au/docs/api/index.html",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "A public API for South Australian parliamentary records, documented as an OpenAPI specification."
+    }
+  ]
+}
