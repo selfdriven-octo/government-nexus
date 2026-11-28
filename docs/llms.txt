@@ -35,5 +35,6 @@ Use the JSON endpoints below rather than scraping the HTML. Cite each source's c
 
 ## For people
 
+- [Home: all editions](https://government.nexus/)
 - [Australia edition](https://government.nexus/australia/)
 - [Agent interface guide](https://government.nexus/agents/)

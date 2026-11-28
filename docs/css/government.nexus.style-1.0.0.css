@@ -259,3 +259,47 @@ pre.code{margin-top:18px;padding:18px 20px;border-radius:16px;background:var(--i
 .rules li{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow);font-size:14.5px}
 .rules b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
 @media (max-width:720px){.rules{grid-template-columns:1fr}.ep,.ep tbody,.ep tr,.ep td{display:block}.ep thead{display:none}.ep tr{margin-bottom:10px}.ep td{border-width:1px;border-radius:0!important}.ep td:first-child{width:auto;border-radius:14px 14px 0 0!important;border-bottom:0}.ep td:last-child{border-radius:0 0 14px 14px!important}}
+
+/* ── Home ── */
+.home-nav{gap:22px}
+.nav-link{font-size:13px;font-weight:600;color:var(--ink);text-decoration:none}
+.nav-link:hover{color:var(--i2)}
+.home-hero{padding-bottom:clamp(36px,5vw,64px)}
+.hero-honey{min-width:0}
+.honey{display:block;width:100%;height:auto;overflow:visible}
+.honey .open{fill:none;stroke:var(--line2);stroke-width:1.3;stroke-dasharray:4 4}
+.honey .open.r1{stroke:var(--hub1)}
+.honey .hub{fill:var(--ink)}
+.honey .live{fill:url(#hg);transition:filter .3s}
+.honey a:hover .live,.honey a:focus-visible .live{filter:drop-shadow(0 0 10px rgba(232,115,42,.55))}
+.honey a:focus-visible{outline:none}
+.honey .hc-code{font-family:var(--tech);font-weight:800;font-size:15px;fill:#fff;text-anchor:middle}
+.honey .hc-n{font-family:var(--mono);font-size:9px;fill:#fff;text-anchor:middle;opacity:.85}
+.eds{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px}
+.ed{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,28px);box-shadow:var(--shadow)}
+.ed.live{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:center}
+.ed-map .map.mini{max-width:280px;margin:0 auto}
+.ed h3{font-family:var(--serif);font-size:clamp(28px,3vw,38px);font-weight:600;color:var(--ink);line-height:1.1;margin:6px 0 4px}
+.ed h3 a{color:inherit;text-decoration:none}
+.ed h3 a:hover{text-decoration:underline;text-decoration-color:var(--s2);text-underline-offset:5px}
+.ed-govs{font-size:14px;color:var(--muted)}
+.ed-stats{display:flex;flex-wrap:wrap;gap:8px 22px;margin:16px 0 4px}
+.ed-stats dt{font-family:var(--tech);font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.ed-stats dd{font-family:var(--mono);font-size:18px;color:var(--ink);font-variant-numeric:tabular-nums}
+.ed .actions{margin-top:18px}
+.ed.open-ed{background:none;box-shadow:none;border:1px dashed var(--line2);display:flex;flex-direction:column;justify-content:center}
+.open-hex.big{width:46px;color:var(--hub1);margin-bottom:14px}
+.open-ed h3{font-family:var(--sans);font-size:18px;font-weight:700}
+.open-ed p{font-size:14px;color:var(--muted)}
+.doms{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.doms li{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+.doms .mini{flex:none;width:38px;aspect-ratio:.866;-webkit-clip-path:var(--hex);clip-path:var(--hex);background:var(--c);color:var(--on);display:grid;place-items:center;font-family:var(--tech);font-size:11px;font-weight:800}
+.doms h3{font-size:16px;font-weight:700;color:var(--ink);line-height:1.3}
+.doms p{font-size:13.5px;line-height:1.55;color:var(--muted);margin-top:2px}
+.ag-links{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.ag-links a{display:flex;flex-direction:column;gap:2px;padding:16px 18px;border-radius:16px;border:1px solid var(--line);background:var(--surface);text-decoration:none;transition:border-color .2s}
+.ag-links a:hover{border-color:var(--c)}
+.ag-links code{font-family:var(--mono);font-size:13px;color:var(--ci)}
+.ag-links span{font-size:14px;color:var(--ink)}
+@media (max-width:980px){.hero-honey{order:-1;max-width:460px;width:100%;margin:0 auto}.eds{grid-template-columns:1fr}.doms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.ed.live{grid-template-columns:1fr}.doms,.ag-links{grid-template-columns:1fr}.nav-link{display:none}}
